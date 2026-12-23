@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7ETTA CREATIVE</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="#home" class="logo">7ETTA<span>.</span></a>
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#services">SERVICES</a>
+            <a href="#suggest">SUGGEST A PLACE</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <img src="7etta-bg.jpg" class="hero-bg" alt="">
+        <p class="eyebrow">CREATIVE AGENCY</p>
+        <h1>Every Brand Has<br><span>Its Own Place.</span></h1>
+        <p class="hero-text">
+            We help brands find their identity, stand out
+            and create something unforgettable.
+        </p>
+        <a href="#suggest" class="gold-btn">DISCOVER YOUR PLACE ↗</a>
+        <div class="hero-bottom">BRANDING · DESIGN · MEDIA · MARKETING</div>
+    </section>
+
+    <section class="about" id="about">
+        <p class="eyebrow">WHO WE ARE</p>
+        <h2>We Create<br><span>Different Stories.</span></h2>
+        <p>
+            We're 7ETTA CREATIVE, a full-service creative
+            agency offering everything a brand needs to
+            start right, grow, and build a unique identity.
+        </p>
+        <p>
+            From branding and design to social media,
+            photography, video production, media buying,
+            marketing, content writing and event management.
+        </p>
+        <p>
+            Every brand has its own place, and we're here
+            to help it find that place and stand out.
+        </p>
+    </section>
+
+    <section class="services" id="services">
+        <p class="eyebrow">WHAT WE DO</p>
+        <h2>Our <span>Services</span></h2>
+        <div class="service-grid">
+            <div>01 / Branding & Design</div>
+            <div>02 / Social Media</div>
+            <div>03 / Photography</div>
+            <div>04 / Video Production</div>
+            <div>05 / Media Buying</div>
+            <div>06 / Marketing</div>
+            <div>07 / Content Writing</div>
+            <div>08 / Event Management</div>
+        </div>
+    </section>
+
+    <section class="suggest" id="suggest">
+        <p class="eyebrow">YOUR RECOMMENDATION</p>
+        <h2>Know a Place?<br><span>Tell Us About It.</span></h2>
+        <p class="form-intro">
+            Help us discover amazing places worth sharing.
+        </p>
+
+        <form id="placeForm">
+
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your first name" required>
+
+            <label for="phone">Mobile Number</label>
+            <input id="phone" name="phone" type="tel" placeholder="Your mobile number" required>
+
+            <label for="type">Place Type</label>
+            <select id="type" name="type" required>
+                <option value="">Select place type</option>
+                <option value="Restaurant">Restaurant</option>
+                <option value="Cafe">Cafe</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <div id="otherBox" hidden>
+                <label for="other">Specify Place Type</label>
+                <input id="other" name="other" type="text" placeholder="What kind of place?">
+            </div>
+
+            <label for="address">Location / Address</label>
+            <textarea id="address" name="address" placeholder="Where is this place?" required></textarea>
+
+            <button type="submit" class="gold-btn">SUBMIT YOUR PLACE ↗</button>
+
+            <p id="message"></p>
+        </form>
+    </section>
+
+    <footer id="contact">
+        <h2>LET'S CONNECT.</h2>
+        <p>Follow our journey and discover our world.</p>
+
+        <div class="social">
+            <a href="https://www.facebook.com/share/1AWLiQAGf7/" target="_blank">Facebook</a>
+
+            <a href="https://www.instagram.com/7etta_creative?gwpx=Znd3d203ZmhkdXBl" target="_blank">Instagram</a>
+
+            <a href="https://www.tiktok.com/@7ettacreative?is_from_webapp=1&sender_device=pc" target="_blank">TikTok</a>
+        </div>
+
+        <div class="footer-logo">7ETTA<span>.</span></div>
+        <p>YOUR BRAND DESERVES TO BE SOMEWHERE DIFFERENT.</p>
+        <small>© 2026 7ETTA CREATIVE. ALL RIGHTS RESERVED.</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

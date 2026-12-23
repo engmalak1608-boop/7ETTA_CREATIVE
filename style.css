@@ -1,0 +1,461 @@
+
+/* =========================
+   7ETTA CREATIVE
+   COLOR PALETTE
+========================= */
+
+:root {
+    --burgundy: #74152F;
+    --baby-blue: #83BDE0;
+    --warm-yellow: #F5B719;
+    --warm-cream: #F6E8B9;
+    --white: #ffffff;
+    --dark: #24151A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--warm-cream);
+    color: var(--burgundy);
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--burgundy);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--warm-cream);
+    text-decoration: none;
+}
+
+.logo span,
+.footer-logo span {
+    color: var(--warm-yellow);
+}
+
+.header nav {
+    display: flex;
+    gap: 30px;
+}
+
+.header nav a {
+    color: var(--warm-cream);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.header nav a:hover {
+    color: var(--warm-yellow);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 150px 20px 100px;
+    overflow: hidden;
+    background: var(--burgundy);
+    color: var(--warm-cream);
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: .35;
+    z-index: 0;
+}
+
+/* Burgundy overlay over background image */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(116, 21, 47, .90),
+        rgba(116, 21, 47, .65)
+    );
+    z-index: 1;
+}
+
+.hero > *:not(.hero-bg) {
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    color: var(--warm-yellow);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--warm-yellow);
+}
+
+.hero-text {
+    max-width: 500px;
+    line-height: 1.8;
+    font-size: 16px;
+    color: var(--warm-cream);
+    margin-bottom: 35px;
+}
+
+.gold-btn {
+    display: inline-block;
+    padding: 16px 30px;
+    background: var(--warm-yellow);
+    color: var(--burgundy);
+    border: none;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.gold-btn:hover {
+    background: var(--baby-blue);
+    transform: translateY(-4px);
+}
+
+.hero-bottom {
+    position: absolute !important;
+    bottom: 30px;
+    color: var(--warm-cream);
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about {
+    padding: 110px 15%;
+    text-align: center;
+    background: var(--warm-cream);
+}
+
+.about .eyebrow {
+    color: var(--burgundy);
+}
+
+.about h2,
+.services h2,
+.suggest h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.2;
+    margin-bottom: 30px;
+    color: var(--burgundy);
+}
+
+.about h2 span,
+.services h2 span,
+.suggest h2 span {
+    color: var(--baby-blue);
+}
+
+.about p:not(.eyebrow) {
+    max-width: 700px;
+    margin: 0 auto 18px;
+    line-height: 1.9;
+    color: #65434C;
+    font-size: 15px;
+}
+
+/* =========================
+   SERVICES SECTION
+========================= */
+
+.services {
+    padding: 100px 10%;
+    text-align: center;
+    background: var(--baby-blue);
+}
+
+.services .eyebrow {
+    color: var(--burgundy);
+}
+
+.services h2 span {
+    color: var(--warm-cream);
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    max-width: 900px;
+    margin: 50px auto 0;
+}
+
+.service-grid div {
+    padding: 25px;
+    background: var(--warm-cream);
+    color: var(--burgundy);
+    text-align: left;
+    font-size: 15px;
+    font-weight: 600;
+    border-left: 4px solid var(--warm-yellow);
+    transition: .3s;
+}
+
+.service-grid div:hover {
+    background: var(--burgundy);
+    color: var(--warm-cream);
+    transform: translateY(-5px);
+}
+
+/* =========================
+   SUGGEST SECTION
+========================= */
+
+.suggest {
+    padding: 110px 20px;
+    text-align: center;
+    background: var(--burgundy);
+    color: var(--warm-cream);
+}
+
+.suggest h2 {
+    color: var(--warm-cream);
+}
+
+.suggest h2 span {
+    color: var(--warm-yellow);
+}
+
+.suggest .eyebrow {
+    color: var(--baby-blue);
+}
+
+.form-intro {
+    margin-bottom: 40px;
+    color: var(--warm-cream);
+}
+
+#placeForm {
+    max-width: 550px;
+    margin: auto;
+    text-align: left;
+}
+
+#placeForm label {
+    display: block;
+    margin: 20px 0 9px;
+    color: var(--warm-cream);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#placeForm input,
+#placeForm select,
+#placeForm textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid rgba(246, 232, 185, .5);
+    outline: none;
+    background: var(--warm-cream);
+    color: var(--burgundy);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+}
+
+#placeForm input:focus,
+#placeForm select:focus,
+#placeForm textarea:focus {
+    border: 2px solid var(--baby-blue);
+}
+
+#placeForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#placeForm input::placeholder,
+#placeForm textarea::placeholder {
+    color: #99747C;
+}
+
+#placeForm button {
+    margin-top: 25px;
+    width: 100%;
+}
+
+#message {
+    margin-top: 15px;
+    color: var(--baby-blue);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 75px 20px 30px;
+    text-align: center;
+    background: var(--warm-cream);
+    color: var(--burgundy);
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+.social a {
+    color: var(--burgundy);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.social a:hover {
+    color: #83BDE0;
+}
+
+.footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 55px;
+    font-weight: 700;
+    margin: 35px 0 15px;
+}
+
+footer small {
+    display: block;
+    margin-top: 40px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 18px 5%;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .header nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .header nav a {
+        font-size: 10px;
+    }
+
+    .hero {
+        padding-top: 180px;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero-bottom {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .about,
+    .services {
+        padding: 75px 7%;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .suggest {
+        padding: 80px 7%;
+    }
+
+    footer h2 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 380px) {
+    .header nav {
+        gap: 10px;
+    }
+
+    .header nav a {
+        font-size: 9px;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+}
